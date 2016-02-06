@@ -76,3 +76,10 @@ Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach
 ###
 * wymagania dodatkowe i ekstra mogą znacznie wpłynąć na ocenę dodając dodatkowe punkty
 * dodatkowe punkty można otrzymać za jakość i styl kodowania
+
+## Materiały pomocnicze
+* http://slides.com/gregorry/angularjs-training
+* https://code.angularjs.org/1.4.8/docs/guide
+* https://angular-translate.github.io/
+* https://docs.angularjs.org/guide/animations
+* http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
