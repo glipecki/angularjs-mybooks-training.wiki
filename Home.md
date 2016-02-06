@@ -21,7 +21,7 @@ Nad aplikacją można też pracować nie uruchamiająć IDE, należy zbudować s
 - istnieje możliwość uruchomienia z linii poleceń ze wskazaniem folderu zasobów statycznych, wtedy serwer REST będzie chodził z wersji zbudowanej a pliki web będzie można zmieniać i odświeżać w przeglądarce:
 _java -jar target/mybooks-0.1.0-SNAPSHOT.jar --spring.resources.static.locations="file:`pwd`/src/main/resources/static/"_
 
-### Uruchomienie projektu z samego IDE
+### Uruchomienie projektu z IDE
 - z dowolonego IDE wspierającego Maven uruchamiamy jako Java Application na metodzie: _net.lipecki.training.mybooks.MyBooksApplication#main_
 - wszystkie kody części webowej są dla uproszczenia w _src/main/resources/static/_
 - ważne urle:
