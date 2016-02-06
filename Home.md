@@ -3,12 +3,12 @@
 * dostępny Maven >= 3.x.x
 * dostępny nodejs >= 0.10.0 (opcjonalne)
 * dostępna Java >= 1.8
-* - wystarczy wersja rozpakowana, nie musi być instalowana na poziomie systemu ;)
+*     wystarczy wersja rozpakowana, nie musi być instalowana na poziomie systemu ;)
 * IDE własnego wyboru (polecam Eclipse, IntelliJ)
-* - dla IntelliJ wersja Community jest ok
+*     dla IntelliJ wersja Community jest ok
 * edytor kodu, może być IDE, polecam coś lżejszego typu Atom, Sublime Text
-* * https://atom.io/
-* * https://www.sublimetext.com/3
+*     https://atom.io/
+*     https://www.sublimetext.com/3
 
 ### Uruchomienie bez IDE
 
@@ -25,9 +25,9 @@ _java -jar target/mybooks-0.1.0-SNAPSHOT.jar --spring.resources.static.locations
 * z dowolonego IDE wspierającego Maven uruchamiamy jako Java Application na metodzie: _net.lipecki.training.mybooks.MyBooksApplication#main_
 * wszystkie kody części webowej są dla uproszczenia w _src/main/resources/static/_
 * ważne urle:
-** aplikacja REST i Web pod adresem _http://localhost:8080_
-** swagger ui (wykonywalna dokumentacja REST) pod adresem _http://localhost:8080/swagger-ui.html_ (gdyby nie załadowała się od razu lista usług, robimy refresh ;))
-** strona uruchamiająca testy pod adresem _http://localhost:8080/test/SpecRunner.html_
+*     aplikacja REST i Web pod adresem _http://localhost:8080_
+*     swagger ui (wykonywalna dokumentacja REST) pod adresem _http://localhost:8080/swagger-ui.html_ (gdyby nie załadowała się od razu lista usług, robimy refresh ;))
+*     strona uruchamiająca testy pod adresem _http://localhost:8080/test/SpecRunner.html_
 
 ### Live reload
 Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach spowodują automatyczne odświeżenie przeglądarki. Szczególnie przydatne powierzchni roboczej na której zmieszczą się oba okna (z kodem i przeglądarki) równocześnie widoczne ;)
