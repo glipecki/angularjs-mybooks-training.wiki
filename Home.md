@@ -3,9 +3,9 @@
 * dostępny Maven >= 3.x.x
 * dostępny nodejs >= 0.10.0 (opcjonalne)
 * dostępna Java >= 1.8
-* * wystarczy wersja rozpakowana, nie musi być instalowana na poziomie systemu ;)
+* - wystarczy wersja rozpakowana, nie musi być instalowana na poziomie systemu ;)
 * IDE własnego wyboru (polecam Eclipse, IntelliJ)
-* * dla IntelliJ wersja Community jest ok
+* - dla IntelliJ wersja Community jest ok
 * edytor kodu, może być IDE, polecam coś lżejszego typu Atom, Sublime Text
 * * https://atom.io/
 * * https://www.sublimetext.com/3
