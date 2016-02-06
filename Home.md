@@ -18,7 +18,7 @@ Zbudowaną aplikację można uruchomić, np. do testów:
 
 #### Praca nad aplikacją bez IDE
 Nad aplikacją można też pracować nie uruchamiająć IDE, należy zbudować serwer REST i wskazać alternatywne niż jar źródło zasobów statycznych:
-* istnieje możliwość uruchomienia z linii poleceń ze wskazaniem folderu zasobów statycznych, wtedy serwer REST będzie chodził z wersji zbudowanej a pliki web będzie można zmieniać i odświeżać w przeglądarce:
+* istnieje możliwość uruchomienia z linii poleceń ze wskazaniem folderu zasobów statycznych, wtedy serwer REST będzie chodził z wersji zbudowanej, a pliki web będzie można zmieniać i odświeżać w przeglądarce:
 _java -jar target/mybooks-0.1.0-SNAPSHOT.jar --spring.resources.static.locations="file:`pwd`/src/main/resources/static/"_
 
 ### Uruchomienie projektu z IDE
@@ -30,7 +30,7 @@ _java -jar target/mybooks-0.1.0-SNAPSHOT.jar --spring.resources.static.locations
     * strona uruchamiająca testy pod adresem _http://localhost:8080/test/SpecRunner.html_
 
 ### Live reload
-Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach spowodują automatyczne odświeżenie przeglądarki. Szczególnie przydatne powierzchni roboczej na której zmieszczą się oba okna (z kodem i przeglądarki) równocześnie widoczne ;)
+Mając node'a można włączyć tryb livereload, gdzie wszystkie zmiany w plikach spowodują automatyczne odświeżenie przeglądarki. Szczególnie przydatne przy dużej powierzchni roboczej na której zmieszczą się oba okna (z kodem i przeglądarki) równocześnie widoczne ;)
 * potrzebny node
 * jednorazowo uruchamiamy _./init.sh_
 * uruchamiamy do pracy _./grunt_
