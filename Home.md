@@ -1,7 +1,7 @@
 ## Praca z projektem
 ### Wymagania
 * dostępny Maven >= 3.x.x
-* dostępny nodejs >= 0.10.0 (opcjonalne)
+* dostępny nodejs >= 0.10.0 (opcjonalne, dla pracy z live reload)
 * dostępna Java >= 1.8
     * wystarczy wersja rozpakowana, nie musi być instalowana na poziomie systemu ;)
 * IDE własnego wyboru (polecam Eclipse, IntelliJ)
