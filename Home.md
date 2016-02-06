@@ -30,7 +30,7 @@ _java -jar target/mybooks-0.1.0-SNAPSHOT.jar --spring.resources.static.locations
     * strona uruchamiająca testy pod adresem _http://localhost:8080/test/SpecRunner.html_
 
 ### Live reload
-Mając node'a można włączyć tryb livereload, gdzie wszystkie zmiany w plikach spowodują automatyczne odświeżenie przeglądarki. Szczególnie przydatne przy dużej powierzchni roboczej na której zmieszczą się oba okna (z kodem i przeglądarki) równocześnie widoczne ;)
+Mając node'a można włączyć tryb livereload, gdzie wszystkie zmiany w plikach spowodują automatyczne odświeżenie przeglądarki. Szczególnie przydatne przy dużej powierzchni roboczej, na której zmieszczą się oba okna (z kodem i przeglądarki) równocześnie widoczne ;)
 * potrzebny node
 * jednorazowo uruchamiamy _./init.sh_
 * uruchamiamy do pracy _./grunt_
