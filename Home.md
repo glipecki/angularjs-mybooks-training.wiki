@@ -84,3 +84,4 @@ Mając node'a można włączyć tryb livereload, gdzie wszystkie zmiany w plikac
 * https://angular-translate.github.io/
 * https://docs.angularjs.org/guide/animations
 * http://docs.spring.io/spring-boot/docs/current/reference/htmlsingle/
+* https://guides.github.com/activities/hello-world/
