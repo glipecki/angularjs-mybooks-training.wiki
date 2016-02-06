@@ -69,11 +69,12 @@ Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach
 ## Ocena
 
 ### Podstawa oceny
+* **za datę oddania zadania będzie brana data wygenerowania pull request do repozytorium**
 * spełnienie wymagań funkcjonalnych wymaganych
 * stosowanie wzorców i dobrych praktyk, tj. separacja odpowiedzialności
 * wykorzystanie platformowych mechanizmów framework'a
 
-###
+### Dodatki do oceny
 * wymagania dodatkowe i ekstra mogą znacznie wpłynąć na ocenę dodając dodatkowe punkty
 * dodatkowe punkty można otrzymać za jakość i styl kodowania
 
