@@ -36,4 +36,10 @@ Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach
 * uruchamiamy do pracy _./grunt_
 * wszystkie adresy na porcie _9000_, przykładowo aplikacja pod adresem _http://localhost:9000_
 
-## Wymagania
+## Wymagania funkcjonalne
+| Wymaganie        | Obowiązkowość    |
+| ---------------- | ---------------- |
+| Przeglądanie listy książek | xxx |
+| Filtrowanie listy książek | xxx |
+| xxx | xxx |
+| xxx | xxx |
