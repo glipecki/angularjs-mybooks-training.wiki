@@ -39,7 +39,40 @@ Mając node'a można włączyć tryb liverload, gdzie wszystkie zmiany w plikach
 ## Wymagania funkcjonalne
 | Wymaganie        | Obowiązkowość    |
 | ---------------- | ---------------- |
-| Przeglądanie listy książek | xxx |
-| Filtrowanie listy książek | xxx |
-| xxx | xxx |
-| xxx | xxx |
+| Przeglądanie listy książek | wymagane |
+| Filtrowanie listy książek | wymagane |
+| Podgląd istniejącej książki | wymagane |
+| Dodawanie nowej książki | wymagane |
+| Edytowanie książki | wymagane |
+| Możliwość dodania nowego autora podczas dodawania/edytowania książki | wymagane |
+| Możliwość określenia opcjonalnej serii wydawniczej podczas dodawania/edytowania książki | wymagane |
+| Możliwość określenia opcjonalnej jednej kategorii podczas dodawania/edytowania książki | wymagane |
+| Możliwość określenia wielu kategorii podczas dodawania/edytowania książki | dodatkowe |
+| Zarządzanie listą kategorii (dodawanie, edytowanie, lista) | wymagane |
+| Zarządzanie listą serii wydawniczych (dodawanie, edytowanie, lista) | dodatkowe |
+| Menu nawigacyjne z podświetlaniem aktualnie wyświetlonej podstrony | wymagane |
+| Kręcioł podczas ładowania danych/przejść pomiędzy ekranami | dodatkowe |
+| Testy serwisu sprawdzające poprawność korzystania z REST API | wymagane |
+| Testy kontrolera sprawdzające poprawność przygotowywanych danych oraz obsługi interakcji użytkownika na poziomie kontolera | wymagane |
+| Walidacja formularzy dodawania/edytowania (blokowanie wprowadzania niepoprawnych danych) | wymagane |
+| Walidacja formularzy dodawania/edytowania (graficzne wspomaganie użytkownika, komunikaty, stylizacja) | wymagane |
+| Zastosowanie dodatkowych elementów walidacji, np. format wprowadzanych danych dla ISBN | dodatkowe |
+| Przygotowanie własnego walidatora formularza | ekstra |
+| Stworzenie i zastosowanie własnego komponentu (dyrektywy) | dodatkowe |
+| Testy stworzonej dyrektywy | ekstra |
+| Wyświetlanie wiadomości typu toast (tj. np po dodaniu książki robimy przekierowanie na listę książek i na liście wyświetlamy zielony komunikat że książka została dodana) | ekstra |
+| Propozycja logowania zdarzeń w aplikacji | dodatkowe |
+| Wprowadzenie animacji wspartej przez framework (ngAnimate) np. podczas filtrowania wyników na liście książek | ekstra |
+| Wprowadzenie tłumaczeń dla stałych etykiet w szablonach (angular-translate) | ekstra |
+| Zaskocz mnie ;) | ekstra |
+
+## Ocena
+
+### Podstawa oceny
+* spełnienie wymagań funkcjonalnych wymaganych
+* stosowanie wzorców i dobrych praktyk, tj. separacja odpowiedzialności
+* wykorzystanie platformowych mechanizmów framework'a
+
+###
+* wymagania dodatkowe i ekstra mogą znacznie wpłynąć na ocenę dodając dodatkowe punkty
+* dodatkowe punkty można otrzymać za jakość i styl kodowania
