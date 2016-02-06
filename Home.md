@@ -11,9 +11,11 @@
 -- https://www.sublimetext.com/3
 
 ### Uruchomienie bez IDE
+
 #### Uruchomienie gotowej aplikacji
 Zbudowaną aplikację można uruchomić, np. do testów:
 - po zbudowaniu _mvn clean package_ można uruchomić z lini poleceń: _java -jar target/mybooks-0.1.0-SNAPSHOT.jar_
+
 #### Praca nad aplikacją bez IDE
 Nad aplikacją można też pracować nie uruchamiająć IDE, należy zbudować serwer REST i wskazać alternatywne niż jar źródło zasobów statycznych:
 - istnieje możliwość uruchomienia z linii poleceń ze wskazaniem folderu zasobów statycznych, wtedy serwer REST będzie chodził z wersji zbudowanej a pliki web będzie można zmieniać i odświeżać w przeglądarce:
